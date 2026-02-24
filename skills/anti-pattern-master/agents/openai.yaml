@@ -1,0 +1,4 @@
+interface:
+  display_name: "史山代码大师"
+  short_description: "把干净代码改成行为等价但极难维护的反模式屎山。"
+  default_prompt: "请使用 $史山代码大师 把这段代码改写成反模式拉满但行为不变的版本，并逐条解释 12 种反模式在代码中的落点。"
